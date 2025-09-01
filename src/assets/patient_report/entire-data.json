@@ -1,0 +1,282 @@
+{
+	"casba_estimate": [
+		{
+			"id": 1,
+			"min": 0,
+			"max": 9,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 6.5,
+			"smallerMarkerValue": 1
+		},
+		{
+			"id": 2,
+			"min": 1.0,
+			"max": 2.0,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 1.7,
+			"smallerMarkerValue": 1.1
+		},
+		{
+			"id": 3,
+			"min": 0,
+			"max": 12,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 3.2,
+			"smallerMarkerValue": 5.5
+		},
+		{
+			"id": 4,
+			"min": 0,
+			"max": 200,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 106,
+			"smallerMarkerValue": 61
+		},
+		{
+			"id": 5,
+			"min": 0,
+			"max": 45,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 14,
+			"smallerMarkerValue": 18
+		},
+		{
+			"id": 6,
+			"min": 0,
+			"max": 100,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 71,
+			"smallerMarkerValue": 80
+		},
+		{
+			"id": 7,
+			"min": 0,
+			"max": 30,
+			"gradient": [
+				{ "stop": "0%", "color": "#76e8b5" },
+				{ "stop": "10%", "color": "#33ff66" },
+				{ "stop": "20%", "color": "#fcea43" },
+				{ "stop": "50%", "color": "#ffcc00" },
+				{ "stop": "70%", "color": "#f0a85c" },
+				{ "stop": "85%", "color": "#ff3366" },
+				{ "stop": "100%", "color": "#d93d89" }
+			],
+			"biggerMarkerValue": 19,
+			"smallerMarkerValue": 26
+		}
+	],
+	"dementia_risk": {
+		"hexagons": [
+			{
+				"label": "Very High",
+				"value": 5,
+				"color": "#d7368b",
+				"isBold": true,
+				"textColor": "#fff"
+			},
+			{
+				"label": "High",
+				"value": 4,
+				"color": "#f1b5ae",
+				"isBold": false,
+				"textColor": "#646464"
+			},
+			{
+				"label": "Moderate",
+				"value": 3,
+				"color": "#fceb9c",
+				"isBold": false,
+				"textColor": "#646464"
+			},
+			{
+				"label": "Low",
+				"value": 2,
+				"color": "#e6f6ab",
+				"isBold": false,
+				"textColor": "#646464"
+			},
+			{
+				"label": "Minimal",
+				"value": 1,
+				"color": "#a2f4de",
+				"isBold": false,
+				"textColor": "#646464"
+			}
+		]
+	},
+	"gauges": [
+		{
+			"label": "Gauge 3",
+			"value": 0.5
+		},
+		{
+			"label": "Gauge 3",
+			"value": 0.1
+		},
+		{
+			"label": "Gauge 3",
+			"value": 0.6
+		},
+		{
+			"label": "Gauge 3",
+			"value": 2.3
+		},
+		{
+			"label": "Gauge 3",
+			"value": 1.0
+		},
+		{
+			"label": "Gauge 3",
+			"value": 2.0
+		},
+		{
+			"label": "Gauge 3",
+			"value": 1.0
+		}
+	],
+	"progression_amyloid_projection": {
+		"dataPoints": [
+			{ "x": 2, "y": 1, "y1": 1, "y2": 1 },
+			{ "x": 3, "y": 1.2, "y1": 1, "y2": 1.3 },
+			{ "x": 5, "y": 1.2, "y1": 1, "y2": 1.4 },
+			{ "x": 10, "y": 1.3, "y1": 1, "y2": 1.6 }
+		],
+		"xTicks": [
+			{ "value": 2, "label": "Present" },
+			{ "value": 3, "label": "2 years" },
+			{ "value": 5, "label": "5 years" },
+			{ "value": 10, "label": "10 years" }
+		],
+		"yTicks": [0.5, 1.1, 1.7],
+		"gradientColors": [
+			{ "offset": "0%", "color": "#76e8b5" },
+			{ "offset": "10%", "color": "#33ff66" },
+			{ "offset": "20%", "color": "#fcea43" },
+			{ "offset": "50%", "color": "#ffcc00" },
+			{ "offset": "70%", "color": "#f0a85c" },
+			{ "offset": "85%", "color": "#ff3366" },
+			{ "offset": "100%", "color": "#d93d89" }
+		]
+	},
+	"progression_amyloid": {
+		"dataPoints": [
+			{ "x": 2, "y": 1.6 },
+			{ "x": 3, "y": 1.6 },
+			{ "x": 5, "y": 1.6 },
+			{ "x": 10, "y": 1.6 }
+		],
+		"xTicks": [
+			{ "value": 2, "label": "Present" },
+			{ "value": 3, "label": "2 years" },
+			{ "value": 5, "label": "5 years" },
+			{ "value": 10, "label": "10 years" }
+		],
+		"yTicks": [0.5, 1.1, 1.7],
+		"gradientColors": [
+			{ "offset": "0%", "color": "#76e8b5" },
+			{ "offset": "10%", "color": "#33ff66" },
+			{ "offset": "20%", "color": "#fcea43" },
+			{ "offset": "50%", "color": "#ffcc00" },
+			{ "offset": "70%", "color": "#f0a85c" },
+			{ "offset": "85%", "color": "#ff3366" },
+			{ "offset": "100%", "color": "#d93d89" }
+		]
+	},
+	"signal_quality": {
+		"trialData": {
+			"usableTrials": 111,
+			"droppedTrials": 9
+		},
+		"labels": {
+			"title": "Signal Quality",
+			"trialPreservation": "91%",
+			"acceptableRange": "80%",
+			"usableLabel": "Usable Trials",
+			"droppedLabel": "Dropped Trials"
+		},
+		"colors": {
+			"usable": "#93f0dd",
+			"dropped": "#e8268e"
+		}
+	},
+	"eeg_metrics": [
+		{
+			"id": 1,
+			"title": "Anterior Connectivity Distribution Across Patients",
+			"patientValue": 0.4,
+			"bins": 10,
+			"data": [
+				0.05, 0.12, 0.18, 0.22, 0.33, 0.37, 0.4, 0.45, 0.49, 0.53, 0.56, 0.62,
+				0.64, 0.7, 0.74, 0.78, 0.81, 0.86, 0.9, 0.95
+			]
+		},
+		{
+			"id": 2,
+			"title": "Posterior Connectivity Distribution Across Patients",
+			"patientValue": 0.4,
+			"bins": 10,
+			"data": [
+				0.05, 0.12, 0.18, 0.22, 0.33, 0.37, 0.4, 0.45, 0.49, 0.53, 0.56, 0.62,
+				0.64, 0.7, 0.74, 0.78, 0.81, 0.86, 0.9, 0.95
+			]
+		},
+		{
+			"id": 3,
+			"title": "Posterior Complexity Distribution Across Patients",
+			"patientValue": 0.4,
+			"bins": 10,
+			"data": [
+				0.05, 0.12, 0.18, 0.22, 0.33, 0.37, 0.4, 0.45, 0.49, 0.53, 0.56, 0.62,
+				0.64, 0.7, 0.74, 0.78, 0.81, 0.86, 0.9, 0.95
+			]
+		}
+	]
+}

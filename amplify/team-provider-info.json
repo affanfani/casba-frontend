@@ -1,0 +1,50 @@
+{
+  "devenv": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-casba-devenv-e7dcd-authRole",
+      "UnauthRoleArn": "arn:aws:iam::502009979095:role/amplify-casba-devenv-e7dcd-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::502009979095:role/amplify-casba-devenv-e7dcd-authRole",
+      "Region": "us-west-1",
+      "DeploymentBucketName": "amplify-casba-devenv-e7dcd-deployment",
+      "UnauthRoleName": "amplify-casba-devenv-e7dcd-unauthRole",
+      "StackName": "amplify-casba-devenv-e7dcd",
+      "StackId": "arn:aws:cloudformation:us-west-1:502009979095:stack/amplify-casba-devenv-e7dcd/b9218170-f6e1-11ef-ad0b-0239c784093f",
+      "AmplifyAppId": "d34wjoub6q8xag"
+    },
+    "categories": {
+      "auth": {
+        "CASBA": {}
+      },
+      "storage": {
+        "s3casbastoragedevenv": {}
+      },
+      "api": {
+        "CASBA": {}
+      }
+    }
+  },
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-casba-dev-2a8ac-authRole",
+      "UnauthRoleArn": "arn:aws:iam::502009979095:role/amplify-casba-dev-2a8ac-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::502009979095:role/amplify-casba-dev-2a8ac-authRole",
+      "Region": "us-west-1",
+      "DeploymentBucketName": "amplify-casba-dev-2a8ac-deployment",
+      "UnauthRoleName": "amplify-casba-dev-2a8ac-unauthRole",
+      "StackName": "amplify-casba-dev-2a8ac",
+      "StackId": "arn:aws:cloudformation:us-west-1:502009979095:stack/amplify-casba-dev-2a8ac/e114f810-c888-11ef-a5aa-0636c2035b7d",
+      "AmplifyAppId": "d34wjoub6q8xag"
+    },
+    "categories": {
+      "auth": {
+        "CASBA": {}
+      },
+      "storage": {
+        "s3casbastorage0a781c17": {}
+      },
+      "api": {
+        "CASBA": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<template>
+  <svg
+    :width="size"
+    :height="size"
+    viewBox="0 0 18 18"
+    fill="none"
+    :class="className"
+  >
+    <path
+      d="M6.5 16.5H3.16667C2.72464 16.5 2.30072 16.3244 1.98816 16.0118C1.67559 15.6993 1.5 15.2754 1.5 14.8333V3.16667C1.5 2.72464 1.67559 2.30072 1.98816 1.98816C2.30072 1.67559 2.72464 1.5 3.16667 1.5H6.5M12.3333 13.1667L16.5 9M16.5 9L12.3333 4.83333M16.5 9H6.5"
+      :stroke="color"
+      :stroke-width="strokeWidth"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+</template>
+
+<script>
+export default {
+  name: "LogoutIcon",
+  props: {
+    size: {
+      type: [Number, String],
+      default: 18,
+    },
+    color: {
+      type: String,
+      default: "currentColor",
+    },
+    strokeWidth: {
+      type: [Number, String],
+      default: 1.66667,
+    },
+    className: {
+      type: String,
+      default: "",
+    },
+  },
+};
+</script>
+
+<style scoped></style>
